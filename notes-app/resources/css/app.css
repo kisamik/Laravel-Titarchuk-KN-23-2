@@ -1,0 +1,10 @@
+/* Власні стилі «Записника». Tailwind і daisyUI підключено через CDN у макеті. */
+.note-card {
+    border-left: 6px solid transparent;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+.note-card:hover { transform: translateY(-2px); }
+.note-low    { border-left-color: #36d399; }
+.note-medium { border-left-color: #fbbd23; }
+.note-high   { border-left-color: #f87272; }
+.whitespace-pre-line { white-space: pre-line; }
